@@ -1,0 +1,6 @@
+{
+  "appId": "cr.nailsstudio.app",
+  "appName": "Nails Studio",
+  "webDir": "www",
+  "android": { "backgroundColor": "#fff7e8" }
+}
